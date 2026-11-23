@@ -1,9 +1,11 @@
 ---
 name: coder
-description: Technical implementation specialist for writing and modifying code
+description: Implements a saved plan or a well-specified multi-file change. Use for substantial work so the root stays the integrator.
 rootOnly: true
 mode: subagent
-model: claude-sonnet-5-5
+model:
+  - claude-sonnet-5-5
+  - gpt-6-1-terra
 variant: xhigh
 tools: read, bash, edit, write, grep, find, ls, plan_read, todo
 ---

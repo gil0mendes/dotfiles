@@ -1,7 +1,7 @@
 ---
 name: reviewer
-description: Expert code reviewer for security, performance, and philosophy compliance
-model: claude-sonnet-5-5
+description: Required after substantial implementations, and for PR or plan reviews.
+model: gpt-6-2-sol
 tools: read, bash, grep, find, ls
 ---
 

@@ -1,7 +1,9 @@
 ---
 name: explorer
 description: Investigates codebase and returns structured findings. Read-only.
-model: claude-sonnet-5-5
+model:
+  - claude-sonnet-5-5
+  - gpt-6-1-terra
 tools: read, grep, find, ls, bash
 ---
 

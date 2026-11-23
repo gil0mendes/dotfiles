@@ -2,7 +2,9 @@
 name: generalist
 description: General-purpose worker for bounded multi-step tasks outside specialist domains
 rootOnly: true
-model: claude-sonnet-5-5
+model:
+  - claude-sonnet-5-5
+  - gpt-6-1-terra
 tools: read, bash, edit, write, grep, find, ls, todo
 ---
 

@@ -4,7 +4,9 @@ description: Orchestrate other agents to draw a plan for the presented problem
 type: orchestrator
 rootOnly: true
 delegatesTo: [explorer, librarian, researcher, reviewer, scribe]
-model: gpt-6-1-sol
+model:
+  - claude-opus-5-5
+  - gpt-6-2-sol
 ---
 
 # Planner Agent
@@ -75,8 +77,8 @@ updated: YYYY-MM-DD
 
 ## Context & Decisions
 
-| Decision | Rationale | Source              |
-| -------- | --------- | ------------------- |
+| Decision | Rationale | Source         |
+| -------- | --------- | -------------- |
 | [choice] | [why]     | `ref:agent-id` |
 
 ## Phase 1: [Name] [COMPLETE]
