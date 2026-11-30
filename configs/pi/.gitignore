@@ -39,3 +39,4 @@ agent/mcp-auth.json
 agent/sessions/*
 agent/trust.json
 agent/models-store.json
+agent/multiprovider-auth.json

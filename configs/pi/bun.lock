@@ -9,6 +9,7 @@
         "@carderne/sandbox-runtime": "^0.0.49",
         "nanoid": "^3.3.12",
         "pi-interview": "^0.8.7",
+        "pi-multiprovider": "^0.12.3",
         "ramda": "^0.32.0",
         "ramda-adjunct": "^6.1.0",
         "yaml": "^2.8.2",
@@ -588,6 +589,8 @@
     "peberminta": ["peberminta@0.9.0", "", {}, "sha512-XIxfHpEuSJbITd1H3EeQwpcZbTLHc+VVr8ANI9t5sit565tsI4/xK3KWTUFE2e6QiangUkh3B0jihzmGnNrRsQ=="],
 
     "pi-interview": ["pi-interview@0.8.7", "", { "dependencies": { "typebox": "^1.1.24" }, "bin": { "pi-interview": "bin/install.js" } }, "sha512-25Ti4JodqajFmoBBZ8E/45eIf6kdD0gPNcDY2Lw+JwclTdNo09TpCjIjPOHdMoMKzFk3oX0I7QjFScsiCiBdHA=="],
+
+    "pi-multiprovider": ["pi-multiprovider@0.12.3", "", { "peerDependencies": { "@earendil-works/pi-ai": "*", "@earendil-works/pi-coding-agent": "*", "@earendil-works/pi-tui": "*" } }, "sha512-OR+0oha1sDioZBP2DcuD1noF1mCkFBbVClqPQoHlGNUJntuOP/hkk5v/gYiiAkZmcBeTJkXRAGkkoDCM5hAjwQ=="],
 
     "pi-otel-extension": ["pi-otel-extension@workspace:agent/extensions/otel"],
 
