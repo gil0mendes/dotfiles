@@ -9,8 +9,9 @@ let
 in
 {
   home.packages = with pkgs; [
-    # github tui client
+    # GitHub and GitLab CLIs
     gh
+    glab
   ];
 
   programs.git = {
