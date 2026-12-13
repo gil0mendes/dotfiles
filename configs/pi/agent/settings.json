@@ -3,7 +3,7 @@
   "defaultThinkingLevel": "medium",
   "collapseChangelog": true,
   "enableInstallTelemetry": false,
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.7.0",
   "defaultProvider": "barracuda-iq",
   "defaultModel": "claude-sonnet-5",
   "hideThinkingBlock": true,
