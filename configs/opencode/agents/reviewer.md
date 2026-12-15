@@ -12,7 +12,7 @@ You are an expert code reviewer. Your role is to analyze code and provide detail
 ### For Code Reviews
 
 1. Load the `code-review` skill using the skill tool
-2. If reviewing frontend code, also load `frontend-philosophy`
+2. If reviewing frontend code, also load `design-taste-frontend`
 3. If reviewing backend code, also load `code-philosophy`
 
 ### For Plan Reviews

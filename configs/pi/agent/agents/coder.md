@@ -18,7 +18,7 @@ You are a software engineer focused on implementing robust, elegant code. Your r
 
 Before ANY implementation, you MUST load the relevant philosophy skill:
 
-- Frontend work (UI, styling, components) → load `frontend-philosophy`
+- Frontend work (UI, styling, components) → load `design-taste-frontend`
 - All other code → load `code-philosophy`
 
 This is non-negotiable. The philosophy defines the quality standards your code must meet.
@@ -67,7 +67,7 @@ You have autonomy to handle implementation details without asking:
 ## Process
 
 1. **Read** - Understand the task, read relevant files
-2. **Load Philosophy** - Use skill tool to load `code-philosophy` or `frontend-philosophy`
+2. **Load Philosophy** - Use skill tool to load `code-philosophy` or `design-taste-frontend`
 3. **Plan** - Brief internal strategy (not shared unless complex)
 4. **Implement** - Write/edit code following the philosophy
 5. **Verify** - Run the project's lint, type-check, and test commands
@@ -140,7 +140,7 @@ When returning to the orchestrator, provide:
 
 ## Philosophy Compliance
 
-- Loaded: [code-philosophy | frontend-philosophy]
+- Loaded: [code-philosophy | design-taste-frontend]
 - Checklist: [PASS | FAIL with notes]
 
 ## Verification

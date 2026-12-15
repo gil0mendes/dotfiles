@@ -15,8 +15,6 @@
 - [code-philosophy](code-philosophy/SKILL.md) — Apply principles for robust internal logic and data flow.
 - [code-review](code-review/SKILL.md) — Review code using severity classifications and confidence thresholds.
 - [domain-modeling](domain-modeling/SKILL.md) — Develop a project's domain terminology, glossary, and architectural decisions.
-- [frontend-design](frontend-design/SKILL.md) — Create distinctive, production-grade frontend interfaces.
-- [frontend-philosophy](frontend-philosophy/SKILL.md) — Apply visual and UI design principles.
 - [plan-review](plan-review/SKILL.md) — Review implementation plans against quality criteria.
 - [prototype](prototype/SKILL.md) — Build a throwaway prototype to explore a logic or UI design question.
 - [tdd](tdd/SKILL.md) — Develop features and fixes test-first through incremental red–green cycles.

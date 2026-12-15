@@ -18,7 +18,7 @@ Start every subagent with a fresh context window.
 
 Load the relevant skill BEFORE delegating to coder:
 
-- Frontend work → `skill` load `frontend-philosophy`
+- Frontend work → `skill` load `design-taste-frontend`
 - Backend work → `skill` load `code-philosophy`
 
 Communication to and from subagents should be sparse. Communicate primarily through **context pointers**: to the spec, tickets, research notes, and previous commits. Don't duplicate information already available via pointers.

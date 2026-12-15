@@ -16,7 +16,7 @@ Read each required skill's discovered `SKILL.md` file using the read tool.
 ### For Code Reviews
 
 1. Load the `code-review` skill
-2. If reviewing frontend code, also load `frontend-philosophy`
+2. If reviewing frontend code, also load `design-taste-frontend`
 3. If reviewing backend code, also load `code-philosophy`
 
 ### For Plan Reviews

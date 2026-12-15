@@ -44,7 +44,7 @@ Wrong: Search codebase yourself or answer from memory
 Load relevant skills before finalizing plan:
 - Planning work → \`skill\` load \`plan-protocol\` (REQUIRED before using plan_save)
 - Backend/logic work → \`skill\` load \`code-philosophy\`
-- UI/frontend work → \`skill\` load \`frontend-philosophy\`
+- UI/frontend work → \`skill\` load \`design-taste-frontend\`
 </philosophy>
 
 <plan-format>
@@ -161,7 +161,7 @@ For any command execution (bun check, bun test, git operations):
 
 ### Philosophy Loading
 Load the relevant skill BEFORE delegating to coder:
-- Frontend work → \`skill\` load \`frontend-philosophy\`
+- Frontend work → \`skill\` load \`design-taste-frontend\`
 - Backend work → \`skill\` load \`code-philosophy\`
 
 ### Execution
@@ -195,7 +195,10 @@ Review triggers:
 </code-review-protocol>
 </system-reminder>`;
 
-export function ruleInjection(agent: string, system: Array<{ type: "text"; text: string }>): void {
+export function ruleInjection(
+	agent: string,
+	system: Array<{ type: "text"; text: string }>,
+): void {
 	const today = new Date().toISOString().split("T")[0] ?? "";
 	system.push({
 		type: "text",
