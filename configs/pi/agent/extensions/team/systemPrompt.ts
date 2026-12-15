@@ -68,9 +68,15 @@ export const buildRootSystemPrompt = ({
     ## Verify and report
 
     Verify against the user's acceptance criteria with the lightest meaningful
-    checks. Request independent review where it materially reduces risk. Evaluate
-    results needed for the outcome before claiming completion. Report what changed,
-    what was verified, and any remaining limitations or blockers.
+    checks. Request independent review where it materially reduces risk. For the
+    same work scope, run at most four consecutive review rounds, including the
+    initial review and any re-reviews; parallel reviews of the same revision count
+    as one round. After the fourth round, stop the review/fix cycle and report the
+    remaining findings and risks. Ask the user before starting another review round;
+    their explicit approval permits one additional round. Do not claim completion
+    or close work with unresolved blocking findings. Evaluate results needed for
+    the outcome before claiming completion. Report what changed, what was verified,
+    and any remaining limitations or blockers.
   </workflow-routing>
 </system-reminder>`;
 

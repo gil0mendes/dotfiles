@@ -47,6 +47,16 @@ describe("root team system prompt", () => {
 		expect(discoverAgents).not.toHaveBeenCalled();
 	});
 
+	it("limits consecutive review rounds and requires user approval to continue", () => {
+		const prompt = buildRootSystemPrompt({ agents: "" });
+
+		expect(prompt).toMatch(/at most four consecutive review rounds/);
+		expect(prompt).toMatch(/initial review and any re-reviews/);
+		expect(prompt).toMatch(/parallel reviews of the same revision count\s+as one round/);
+		expect(prompt).toMatch(/Ask the user before starting another review round/);
+		expect(prompt).toMatch(/Do not claim completion\s+or close work with unresolved blocking findings/);
+	});
+
 	it("covers shared plan handoff, ephemeral fallback, and coordinated updates", () => {
 		const prompt = buildRootSystemPrompt({ agents: "" });
 
