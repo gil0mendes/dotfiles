@@ -1,27 +1,56 @@
 {
-  "version": 3,
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "fx",
+    "gemini-cli",
+    "github-copilot",
+    "goose",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed",
+    "zencoder"
+  ],
   "skills": {
     "agent-browser": {
+      "commit": "a69c9190b40ced6ef99d3e64aabb9deab8716024",
+      "installedAt": "2026-03-30T14:27:20.633Z",
+      "skillFolderHash": "d75a393c9a371295c6d6be46c34938e76ef21184",
+      "skillPath": "skills/agent-browser/SKILL.md",
       "source": "vercel-labs/agent-browser",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
-      "skillPath": "skills/agent-browser/SKILL.md",
-      "skillFolderHash": "d75a393c9a371295c6d6be46c34938e76ef21184",
-      "installedAt": "2026-03-30T14:27:20.633Z",
-      "updatedAt": "2026-11-20T00:38:04.947Z",
-      "commit": "a69c9190b40ced6ef99d3e64aabb9deab8716024"
+      "updatedAt": "2026-11-20T00:38:04.947Z"
+    },
+    "design-taste-frontend": {
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "installedAt": "2026-12-15T22:45:34.625Z",
+      "pluginName": "taste-skill",
+      "skillFolderHash": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
+      "updatedAt": "2026-12-15T22:45:34.625Z"
     },
     "find-skills": {
+      "installedAt": "2026-03-30T14:27:54.251Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-03-30T14:27:54.251Z",
       "updatedAt": "2026-11-02T15:09:54.638Z"
     }
   },
-  "dismissed": {
-    "findSkillsPrompt": true
-  }
+  "version": 3
 }
