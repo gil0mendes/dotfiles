@@ -81,6 +81,7 @@
     imagemagick_light
     # tools to work with PDF
     ghostscript
+    poppler-utils
     # tool to render mermaid diagrams
     mermaid-cli
     lua51Packages.luarocks_bootstrap
